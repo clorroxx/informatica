@@ -1,0 +1,5 @@
+# depslib dependency file v1.0
+1728393334 source:d:\informatica\mainn\main.cpp
+	<iostream>
+	<iomanip>
+

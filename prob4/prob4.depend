@@ -1,0 +1,6 @@
+# depslib dependency file v1.0
+1737297981 source:d:\informatica\prob4\main.cpp
+	<iostream>
+	<cmath>
+	<iomanip>
+
